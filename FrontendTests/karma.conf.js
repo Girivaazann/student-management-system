@@ -1,0 +1,1 @@
+module.exports=function(config){config.set({frameworks:['jasmine'],files:['node_modules/angular/angular.js','node_modules/angular-mocks/angular-mocks.js','../StudentManagement.API/wwwroot/js/app.js','../StudentManagement.API/wwwroot/js/auth.service.js','../StudentManagement.API/wwwroot/js/student.service.js','*.spec.js'],browsers:['ChromeHeadless'],singleRun:true});};

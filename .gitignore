@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+bin/
+obj/
+TestResults/
+
+# Frontend dependencies
+node_modules/
+coverage/
+
+# Database files
+*.mdf
+*.ldf
+*.bak
+
+# Secrets and environment configuration
+.env
+.env.*
+secrets.json
+appsettings.Development.json
+appsettings.Production.json
+
+# Deployment credentials
+*.pubxml.user
+*.PublishSettings
+
+# ZIP files
+*.zip

@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "karma start --single-run"
+  },
+  "devDependencies": {
+    "angular": "1.8.2",
+    "angular-mocks": "1.8.2",
+    "jasmine-core": "5.1.2",
+    "karma": "6.4.4",
+    "karma-jasmine": "5.1.0",
+    "karma-chrome-launcher": "3.2.0"
+  }
+}
